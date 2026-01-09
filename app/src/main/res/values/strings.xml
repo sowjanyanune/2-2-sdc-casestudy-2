@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Kerala Info App</string>
+    <string name="company_name">Design &amp; Work</string>
+
+    <string name="title">Kerala – God’s Own Country</string>
+
+    <string name="description">
+        Kerala is a state on the southwestern coast of India, known for its
+        lush greenery, peaceful backwaters, beaches, wildlife, and rich
+        cultural heritage. It is famous for Ayurveda, Kathakali dance,
+        traditional festivals like Onam, and high literacy rate.
+    </string>
+
+    <string name="image_desc">Scenic view of Kerala</string>
+
+    <string name="link1">https://www.keralatourism.org</string>
+    <string name="link2">https://en.wikipedia.org/wiki/Kerala</string>
+
+</resources>
